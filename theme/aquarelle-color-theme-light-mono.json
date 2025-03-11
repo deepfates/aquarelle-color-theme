@@ -76,7 +76,7 @@
     "editor.findMatchBorder": "#D0A215",
     "editor.findMatchHighlightBorder": "#D0A215",
     "editor.findMatchHighlightBackground": "#00000000",
-    "editor.findRangeHighlightBorder": "#D0A215",
+    "editor.findRangeHighlightBorder": "#D0A21580",
     "editor.findRangeHighlightBackground": "#00000000",
     "editorIndentGuide.background1": "#CECDC3",
     "editorLineNumber.foreground": "#878580",
