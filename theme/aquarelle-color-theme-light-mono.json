@@ -1,0 +1,136 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Aquarelle Light Mono (Flexoki)",
+  "tokenColors": [],
+  "colors": {
+    // https://code.visualstudio.com/api/references/theme-color
+
+    // Base colors
+    "focusBorder": "#00000000",
+    "widget.shadow": "#E6E4D9",
+    // "selection.background": "#1d2324",
+
+    // // Input control
+    // "input.background": "#0e1415",
+    // "input.border": "#0e1415",
+    // "input.foreground": "#8dafb2",
+    // "input.placeholderForeground": "#2d3a3b",
+
+    // // Dropdown control
+    // "dropdown.background": "#0e1415",
+    // "dropdown.listBackground": "#0e1415",
+    // "dropdown.border": "#0e1415",
+    // "dropdown.foreground": "#8dafb2",
+
+    // Scrollbar control
+    "scrollbar.shadow": "#00000000",
+    "scrollbarSlider.background": "#B7B5AC4F",
+    "scrollbarSlider.hoverBackground": "#B7B5AC7A",
+
+    // Badge
+    "badge.foreground": "#100F0F",
+    "badge.background": "#00000000",
+
+    // Lists and trees
+    "list.activeSelectionBackground": "#E6E4D9",
+    "list.activeSelectionForeground": "#403E3C",
+    "list.inactiveSelectionBackground": "#E6E4D9",
+    "list.inactiveSelectionForeground": "#403E3C",
+    "list.hoverBackground": "#F2F0E5",
+    "list.hoverForeground": "#403E3C",
+    "list.focusBackground": "#F2F0E5",
+    "list.focusForeground": "#403E3C",
+    "tree.indentGuidesStroke": "#B7B5AC",
+
+    // Activity Bar
+    "activityBar.background": "#E6E4D9",
+    "activityBar.foreground": "#575653",
+    "activityBar.inactiveForeground": "#9F9D96",
+
+    //  Side Bar
+    "sideBar.background": "#E6E4D9",
+    "sideBar.foreground": "#403E3C",
+
+    // Editor Groups & Tabs
+    "editorGroupHeader.tabsBackground": "#E6E4D9",
+    "editorGroupHeader.tabsBorder": "#00000000",
+    "tab.border": "#00000000",
+    "tab.inactiveBackground": "#F2F0E5",
+
+    // Editor colors
+    "editor.background": "#FFFCF0",
+    "editor.foreground": "#100F0F",
+    "editor.selectionBackground": "#C6DDE8",
+    "editor.inactiveSelectionBackground": "#DAD8CE",
+    "editor.lineHighlightBackground": "#F2F0E5",
+    "editor.lineHighlightBorder": "#F2F0E5",
+    "editor.selectionHighlightBorder": "#D0A215",
+    "editor.selectionHighlightBackground": "#00000000",
+    "editorCursor.foreground": "#205EA6",
+    "editor.rangeHighlightBackground": "#00000000",
+    "editor.rangeHighlightBorder": "#00000000",
+    "editor.findMatchBackground": "#D0A215",
+    "editor.findMatchBorder": "#D0A215",
+    "editor.findMatchHighlightBorder": "#D0A215",
+    "editor.findMatchHighlightBackground": "#00000000",
+    "editor.findRangeHighlightBorder": "#D0A215",
+    "editor.findRangeHighlightBackground": "#00000000",
+    "editorIndentGuide.background": "#CECDC3",
+    "editorLineNumber.foreground": "#878580",
+    "editorLineNumber.activeForeground": "#878580",
+
+    // Panel colors
+    "panel.border": "#E6E4D9",
+    "panel.background": "#FFFCF0",
+
+    // Title Bar colors
+    "titleBar.activeBackground": "#E6E4D9",
+    "titleBar.inactiveBackground": "#E6E4D9",
+
+    // Peek view colors
+    "peekView.border": "#B7B5AC",
+    "peekViewEditor.background": "#FFFCF0",
+    "peekViewResult.matchHighlightBackground": "#D0A215",
+    "peekViewResult.selectionBackground": "#E6E4D9",
+    "peekViewResult.selectionForeground": "#403E3C",
+
+    // Status Bar colors
+    "statusBar.background": "#CECDC3",
+    "statusBarItem.hoverBackground": "#CECDC3",
+    "statusBarItem.prominentHoverBackground": "#CECDC3",
+    "statusBar.foreground": "#575653",
+    "statusBar.border": "#B7B5AC",
+    "statusBar.debuggingBackground": "#D0A215",
+    "statusBar.debuggingForeground": "#100F0F",
+    "statusBar.noFolderBackground": "#8B7EC8",
+    "statusBar.noFolderForeground": "#FFFCF0",
+
+    // Git colors
+    "gitDecoration.addedResourceForeground": "#66800B",
+    "gitDecoration.untrackedResourceForeground": "#9F9D96",
+    "gitDecoration.modifiedResourceForeground": "#205EA6",
+    "gitDecoration.conflictingResourceForeground": "#BC5215",
+    "gitDecoration.deletedResourceForeground": "#AF3029",
+    "gitDecoration.submoduleResourceForeground": "#5E409D",
+    "gitDecoration.ignoredResourceForeground": "#CECDC3",
+
+    // Integrated Terminal colors
+    "terminal.foreground": "#100F0F",
+    "terminal.ansiWhite": "#CECDC3",
+    "terminal.ansiBlack": "#100F0F",
+    "terminal.ansiBlue": "#205EA6",
+    "terminal.ansiCyan": "#24837B",
+    "terminal.ansiGreen": "#66800B",
+    "terminal.ansiMagenta": "#5E409D",
+    "terminal.ansiRed": "#AF3029",
+    "terminal.ansiYellow": "#AD8301",
+    "terminal.ansiBrightWhite": "#FFFCF0",
+    "terminal.ansiBrightBlack": "#878580",
+    "terminal.ansiBrightBlue": "#4385BE",
+    "terminal.ansiBrightCyan": "#3AA99F",
+    "terminal.ansiBrightGreen": "#879A39",
+    "terminal.ansiBrightMagenta": "#8B7EC8",
+    "terminal.ansiBrightRed": "#D14D41",
+    "terminal.ansiBrightYellow": "#D0A215"
+  }
+}
