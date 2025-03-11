@@ -14,7 +14,7 @@
   },
   "main": "./extension.js",
   "engines": {
-    "vscode": "^1.0.0"
+    "vscode": "^1.75.0"
   },
   "categories": [
     "Themes"
@@ -78,8 +78,5 @@
   "license": "MIT",
   "devDependencies": {
     "nodemon": "^3.1.9"
-  },
-  "activationEvents": [
-    "onCommand:aquarelle.reloadTheme"
-  ]
+  }
 }

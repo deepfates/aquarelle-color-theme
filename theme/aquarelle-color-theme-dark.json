@@ -109,14 +109,14 @@
     // Editor colors
     "editor.background": "#1C1B1A",
     "editor.foreground": "#FFFCF0",
-    "editor.selectionBackground": "#343331",
-    "editor.inactiveSelectionBackground": "#403E3C",
+    "editor.selectionBackground": "#34333180",
+    "editor.inactiveSelectionBackground": "#403E3C80",
     "editor.lineHighlightBackground": "#282726",
     "editor.lineHighlightBorder": "#282726",
     "editor.selectionHighlightBorder": "#343331",
-    "editor.selectionHighlightBackground": "#343331",
+    "editor.selectionHighlightBackground": "#34333180",
     "editorCursor.foreground": "#D0A215",
-    "editor.findMatchBackground": "#403E3C",
+    "editor.findMatchBackground": "#403E3C80",
     "editor.findMatchBorder": "#DA702C",
     "editor.rangeHighlightBackground": "#00000000",
     "editor.rangeHighlightBorder": "#00000000",
@@ -124,8 +124,8 @@
     "editor.findMatchHighlightBackground": "#00000000",
     "editor.findRangeHighlightBorder": "#DA702C",
     "editor.findRangeHighlightBackground": "#00000000",
-    "editorIndentGuide.background": "#282726",
-    "editorIndentGuide.activeBackground": "#282726",
+    "editorIndentGuide.background1": "#282726",
+    "editorIndentGuide.activeBackground1": "#282726",
     "editorLineNumber.foreground": "#878580",
     "editorLineNumber.activeForeground": "#878580",
 
@@ -188,6 +188,15 @@
     // Editor widget colors
     "editorWidget.background": "#1C1B1A", 
     "editorWidget.border": "#343331",
+    
+    // Quick Input / Command Palette
+    "quickInput.background": "#1C1B1A",
+    "quickInput.foreground": "#DAD8CE",
+    "quickInputList.focusBackground": "#403E3C",
+    "quickInputList.focusForeground": "#FFFCF0",
+    "quickInputTitle.background": "#282726",
+    "pickerGroup.border": "#343331",
+    "pickerGroup.foreground": "#878580",
     
     // Search colors
     "searchEditor.findMatchBackground": "#AD8301",
