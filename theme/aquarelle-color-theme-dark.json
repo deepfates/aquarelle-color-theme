@@ -58,14 +58,16 @@
     // Base colors
     "focusBorder": "#00000000",
     // "widget.shadow": "#DDDDDD",
+    "widget.border": "#343331",
     "selection.background": "#403E3C1C",
 
     // Input control
     "input.background": "#1C1B1A",
-    "input.border": "#1C1B1A",
+    "input.border": "#343331",
     "input.foreground": "#DAD8CE",
     "input.placeholderForeground": "#878580",
-    "inputOption.activeBorder": "#9F9D96",
+    "inputOption.activeBorder": "#205EA6",
+    "inputOption.hoverBackground": "#343331",
 
     // Dropdown control
     "dropdown.background": "#1C1B1A",
@@ -128,8 +130,9 @@
     "editorLineNumber.activeForeground": "#878580",
 
     // Panel colors
-    "panel.border": "#6F6E69",
-    "panel.background": "#1C1B1A",
+    "panel.border": "#282726",
+    "panel.background": "#100F0F",
+    "panelInput.border": "#343331",
 
     // Title Bar colors
     "titleBar.activeBackground": "#343331",
@@ -180,6 +183,15 @@
     "terminal.ansiBrightGreen": "#879A39",
     "terminal.ansiBrightMagenta": "#8B7EC8",
     "terminal.ansiBrightRed": "#D14D41",
-    "terminal.ansiBrightYellow": "#D0A215"
+    "terminal.ansiBrightYellow": "#D0A215",
+
+    // Editor widget colors
+    "editorWidget.background": "#1C1B1A", 
+    "editorWidget.border": "#343331",
+    
+    // Search colors
+    "searchEditor.findMatchBackground": "#AD8301",
+    "searchEditor.findMatchBorder": "#AD8301",
+    "search.resultsInfoForeground": "#878580"
   }
 }

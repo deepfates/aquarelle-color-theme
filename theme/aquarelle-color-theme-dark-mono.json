@@ -8,14 +8,16 @@
     // Base colors
     "focusBorder": "#00000000",
     // "widget.shadow": "#DDDDDD",
+    "widget.border": "#343331",
     "selection.background": "#403E3C1C",
 
     // Input control
     "input.background": "#1C1B1A",
-    "input.border": "#1C1B1A",
+    "input.border": "#343331",
     "input.foreground": "#DAD8CE",
     "input.placeholderForeground": "#878580",
-    "inputOption.activeBorder": "#9F9D96",
+    "inputOption.activeBorder": "#6F6E69",
+    "inputOption.hoverBackground": "#343331",
 
     // Dropdown control
     "dropdown.background": "#1C1B1A",

@@ -8,19 +8,22 @@
     // Base colors
     "focusBorder": "#00000000",
     "widget.shadow": "#E6E4D9",
+    "widget.border": "#CECDC3",
     // "selection.background": "#1d2324",
 
-    // // Input control
-    // "input.background": "#0e1415",
-    // "input.border": "#0e1415",
-    // "input.foreground": "#8dafb2",
-    // "input.placeholderForeground": "#2d3a3b",
+    // Input control
+    "input.background": "#F2F0E5",
+    "input.border": "#CECDC3",
+    "input.foreground": "#100F0F",
+    "input.placeholderForeground": "#878580",
+    "inputOption.activeBorder": "#6F6E69",
+    "inputOption.hoverBackground": "#E6E4D9",
 
-    // // Dropdown control
-    // "dropdown.background": "#0e1415",
-    // "dropdown.listBackground": "#0e1415",
-    // "dropdown.border": "#0e1415",
-    // "dropdown.foreground": "#8dafb2",
+    // Dropdown control
+    "dropdown.background": "#F2F0E5",
+    "dropdown.listBackground": "#F2F0E5",
+    "dropdown.border": "#CECDC3",
+    "dropdown.foreground": "#100F0F",
 
     // Scrollbar control
     "scrollbar.shadow": "#00000000",
@@ -82,6 +85,7 @@
     // Panel colors
     "panel.border": "#E6E4D9",
     "panel.background": "#FFFCF0",
+    "panelInput.border": "#CECDC3",
 
     // Title Bar colors
     "titleBar.activeBackground": "#E6E4D9",
