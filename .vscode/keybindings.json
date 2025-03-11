@@ -1,0 +1,8 @@
+[
+  {
+    "key": "ctrl+shift+r",
+    "mac": "cmd+shift+r",
+    "command": "workbench.action.reloadWindow",
+    "when": "isDevelopment"
+  }
+] 
