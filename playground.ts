@@ -19,5 +19,5 @@ namespace Playground {
 
   // find highlights:
   let someVar;
-  const anotherVar = null; // equivalent to defonce
+  const anotherVar = null;
 }

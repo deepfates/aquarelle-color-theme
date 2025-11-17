@@ -10,7 +10,7 @@ Aquarelle is a thoughtfully crafted color theme that combines the minimalist hig
 
 Most syntax highlighting themes highlight everything they can, turning your code into a distracting rainbow. Aquarelle takes a different approach, focused on what really matters:
 
-- **Minimal highlighting** — Only four key elements are highlighted: strings, constants, comments, and global definitions
+- **Minimal highlighting** — Only essential elements are highlighted: strings, constants, comments, and global definitions
 - **Enhanced readability** — No font variations (bold, italic) that make text harder to scan
 - **Thoughtful color choices** — Using Flexoki's carefully calibrated colors inspired by analog inks and warm paper
 - **Balanced contrast** — Optimized for both light and dark modes without straining your eyes
@@ -31,16 +31,19 @@ Aquarelle only highlights things that really matter and that parsers can identif
 
 ### What Gets Highlighted
 
-- **Strings** — The actual data your code is working with
-- **Constants** — Numbers, symbols, keywords, Boolean values
+- **Strings** — The actual data your code is working with, including regular expressions and symbols
+- **Escape sequences** — Special characters within strings (like `\n`, `\t`) are highlighted differently for clarity
+- **Constants** — Numbers, characters, keywords, and Boolean values
 - **Comments** — Unlike most themes that dim comments, Aquarelle highlights them. If code was complex enough to deserve an explanation, that explanation should be prominent
-- **Global definitions** — Important structural elements of your code
+- **Global definitions** — Important structural elements of your code (functions, classes, variables at module scope)
+- **Punctuation** — Subtle highlighting to aid code structure without distraction
+- **Invalid syntax** — Errors are clearly marked to help catch mistakes quickly
 
 ### What Doesn't Get Highlighted
 
 - **Standard language keywords** — if, else, function, etc. are already obvious
-- **Random syntax** — No need to color every bracket, comma, or operator
 - **Font variations** — No jarring switches between normal, bold, and italic text
+- **Operators and most syntax** — While punctuation gets subtle highlighting for structure, operators and brackets remain uncolored to keep focus on content
 
 By limiting highlighting to just what matters, your brain can quickly learn where to look for specific types of information, making your code easier to scan and understand.
 
