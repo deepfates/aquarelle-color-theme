@@ -1,19 +1,20 @@
 {
-  "name": "chalice-color-theme",
-  "displayName": "Chalice Color Themes",
+  "name": "aquarelle-color-theme",
+  "displayName": "Aquarelle Color Themes",
   "description": "Minimalistic color themes based on Alabaster theme",
-  "version": "1.0.2",
-  "publisher": "artlaman",
+  "version": "1.0.3",
+  "publisher": "deepfates",
   "maintainers": [
-    "Artem Laman <artlaman@yandex.by>"
+    "deepfates <deepfates@gmail.com>"
   ],
   "icon": "icon.png",
   "galleryBanner": {
     "color": "#DDDDDD",
     "theme": "light"
   },
+  "main": "./extension.js",
   "engines": {
-    "vscode": "*"
+    "vscode": "^1.75.0"
   },
   "categories": [
     "Themes"
@@ -29,41 +30,53 @@
     "dark",
     "mono"
   ],
+  "scripts": {
+    "watch": "nodemon --watch theme --ext json --exec echo 'Theme files changed!'"
+  },
   "contributes": {
     "themes": [
       {
-        "id": "chalice-color-theme-light",
-        "label": "Light (Chalice)",
+        "id": "aquarelle-color-theme-light",
+        "label": "Light (Aquarelle)",
         "uiTheme": "vs",
-        "path": "./theme/chalice-color-theme-light.json"
+        "path": "./theme/aquarelle-color-theme-light.json"
       },
       {
-        "id": "chalice-color-theme-light-mono",
-        "label": "Light Mono (Chalice)",
+        "id": "aquarelle-color-theme-light-mono",
+        "label": "Light Mono (Aquarelle)",
         "uiTheme": "vs",
-        "path": "./theme/chalice-color-theme-light-mono.json"
+        "path": "./theme/aquarelle-color-theme-light-mono.json"
       },
       {
-        "id": "chalice-color-theme-dark",
-        "label": "Dark (Chalice)",
+        "id": "aquarelle-color-theme-dark",
+        "label": "Dark (Aquarelle)",
         "uiTheme": "vs-dark",
-        "path": "./theme/chalice-color-theme-dark.json"
+        "path": "./theme/aquarelle-color-theme-dark.json"
       },
       {
-        "id": "chalice-color-theme-dark-mono",
-        "label": "Dark Mono (Chalice)",
+        "id": "aquarelle-color-theme-dark-mono",
+        "label": "Dark Mono (Aquarelle)",
         "uiTheme": "vs-dark",
-        "path": "./theme/chalice-color-theme-dark-mono.json"
+        "path": "./theme/aquarelle-color-theme-dark-mono.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "aquarelle.reloadTheme",
+        "title": "Reload Aquarelle Theme"
       }
     ]
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/artlaman/chalice-color-theme.git"
+    "url": "https://github.com/deepfates/aquarelle-color-theme.git"
   },
   "bugs": {
-    "url": "https://github.com/artlaman/chalice-color-theme/issues"
+    "url": "https://github.com/deepfates/aquarelle-color-theme/issues"
   },
-  "homepage": "https://github.com/artlaman/chalice-color-theme/blob/master/README.md",
-  "license": "MIT"
+  "homepage": "https://github.com/deepfates/aquarelle-color-theme/blob/master/README.md",
+  "license": "MIT",
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
 }

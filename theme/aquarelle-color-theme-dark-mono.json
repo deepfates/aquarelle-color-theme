@@ -1,0 +1,159 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Aquarelle Dark Mono (Flexoki)",
+  "tokenColors": [],
+  "colors": {
+    // https://code.visualstudio.com/api/references/theme-color
+
+    // Base colors
+    "focusBorder": "#00000000",
+    // "widget.shadow": "#DDDDDD",
+    "widget.border": "#343331",
+    "selection.background": "#403E3C1C",
+
+    // Input control
+    "input.background": "#1C1B1A",
+    "input.border": "#343331",
+    "input.foreground": "#DAD8CE",
+    "input.placeholderForeground": "#878580",
+    "inputOption.activeBorder": "#6F6E69",
+    "inputOption.hoverBackground": "#343331",
+
+    // Dropdown control
+    "dropdown.background": "#1C1B1A",
+    "dropdown.listBackground": "#1C1B1A",
+    "dropdown.border": "#6F6E69",
+    "dropdown.foreground": "#DAD8CE",
+
+    // Scrollbar control
+    "scrollbar.shadow": "#00000000",
+    // "scrollbarSlider.background": "#a6a6a64f",
+    // "scrollbarSlider.hoverBackground": "#a6a6a67a",
+
+    // Badge
+    "badge.foreground": "#FFFCF0",
+    "badge.background": "#00000000",
+
+    // Lists and trees
+    "list.activeSelectionBackground": "#6F6E69",
+    "list.activeSelectionForeground": "#FFFCF0",
+    "list.inactiveSelectionBackground": "#6F6E69",
+    "list.inactiveSelectionForeground": "#FFFCF0",
+    "list.hoverBackground": "#403E3C",
+    "list.hoverForeground": "#DAD8CE",
+    "list.focusBackground": "#403E3C",
+    "list.focusForeground": "#DAD8CE",
+    "tree.indentGuidesStroke": "#6F6E69",
+
+    // Activity Bar
+    "activityBar.background": "#343331",
+    "activityBar.foreground": "#DAD8CE",
+    "activityBar.inactiveForeground": "#878580",
+
+    // Side Bar
+    "sideBar.background": "#343331",
+    "sideBar.foreground": "#DAD8CE",
+
+    // Editor Groups & Tabs
+    "editorGroupHeader.tabsBackground": "#343331",
+    "editorGroupHeader.tabsBorder": "#00000000",
+    "tab.border": "#00000000",
+    "tab.inactiveBackground": "#282726",
+
+    // Editor colors
+    "editor.background": "#1C1B1A",
+    "editor.foreground": "#FFFCF0",
+    "editor.selectionBackground": "#34333180",
+    "editor.inactiveSelectionBackground": "#403E3C80",
+    "editor.lineHighlightBackground": "#282726",
+    "editor.lineHighlightBorder": "#282726",
+    "editor.selectionHighlightBorder": "#343331",
+    "editor.selectionHighlightBackground": "#34333180",
+    "editorCursor.foreground": "#D0A215",
+    "editor.findMatchBackground": "#403E3C80",
+    "editor.findMatchBorder": "#DA702C",
+    "editor.rangeHighlightBackground": "#00000000",
+    "editor.rangeHighlightBorder": "#00000000",
+    "editor.findMatchHighlightBorder": "#DA702C",
+    "editor.findMatchHighlightBackground": "#00000000",
+    "editor.findRangeHighlightBorder": "#DA702C80",
+    "editor.findRangeHighlightBackground": "#00000000",
+    "editorIndentGuide.background1": "#282726",
+    "editorIndentGuide.activeBackground1": "#282726",
+    "editorLineNumber.foreground": "#878580",
+    "editorLineNumber.activeForeground": "#878580",
+
+    // Panel colors
+    "panel.border": "#6F6E69",
+    "panel.background": "#1C1B1A",
+
+    // Title Bar colors
+    "titleBar.activeBackground": "#343331",
+    "titleBar.inactiveBackground": "#343331",
+
+    // Peek view colors
+    "peekView.border": "#6F6E69",
+    "peekViewEditor.background": "#1C1B1A",
+    // "peekViewResult.matchHighlightBackground": "#cd974b",
+    "peekViewResult.selectionBackground": "#6F6E69",
+    "peekViewResult.selectionForeground": "#FFFCF0",
+
+    // Status Bar colors
+    "statusBar.background": "#282726",
+    "statusBarItem.hoverBackground": "#282726",
+    "statusBarItem.prominentHoverBackground": "#282726",
+    "statusBar.foreground": "#B7B5AC",
+    "statusBar.border": "#6F6E69",
+    // "statusBar.debuggingBackground": "#FFBC5D",
+    // "statusBar.debuggingForeground": "#000",
+    // "statusBar.noFolderBackground": "#7A3E9D",
+    // "statusBar.noFolderForeground": "#fff",
+
+    // Git colors
+    "gitDecoration.addedResourceForeground": "#A0AF54",
+    "gitDecoration.untrackedResourceForeground": "#9F9D96",
+    "gitDecoration.modifiedResourceForeground": "#66A0C8",
+    "gitDecoration.conflictingResourceForeground": "#EC8B49",
+    "gitDecoration.deletedResourceForeground": "#E8705F",
+    "gitDecoration.submoduleResourceForeground": "#A699D0",
+    "gitDecoration.ignoredResourceForeground": "#575653",
+
+    // Integrated Terminal colors
+    "terminal.foreground": "#FFFCF0",
+    // "terminal.selectionBackground": "#32373877",
+    "terminal.ansiWhite": "#B7B5AC",
+    "terminal.ansiBlack": "#100F0F",
+    "terminal.ansiBlue": "#66A0C8",
+    "terminal.ansiCyan": "#5ABDAC",
+    "terminal.ansiGreen": "#A0AF54",
+    "terminal.ansiMagenta": "#A699D0",
+    "terminal.ansiRed": "#E8705F",
+    "terminal.ansiYellow": "#DFB431",
+    "terminal.ansiBrightWhite": "#FFFCF0",
+    "terminal.ansiBrightBlack": "#878580",
+    "terminal.ansiBrightBlue": "#4385BE",
+    "terminal.ansiBrightCyan": "#3AA99F",
+    "terminal.ansiBrightGreen": "#879A39",
+    "terminal.ansiBrightMagenta": "#8B7EC8",
+    "terminal.ansiBrightRed": "#D14D41",
+    "terminal.ansiBrightYellow": "#D0A215",
+
+    // Editor widget colors
+    "editorWidget.background": "#1C1B1A", 
+    "editorWidget.border": "#343331",
+    
+    // Quick Input / Command Palette
+    "quickInput.background": "#1C1B1A",
+    "quickInput.foreground": "#DAD8CE",
+    "quickInputList.focusBackground": "#403E3C",
+    "quickInputList.focusForeground": "#FFFCF0",
+    "quickInputTitle.background": "#282726",
+    "pickerGroup.border": "#343331",
+    "pickerGroup.foreground": "#878580",
+    
+    // Search colors
+    "searchEditor.findMatchBackground": "#AD830180",
+    "searchEditor.findMatchBorder": "#AD8301",
+    "search.resultsInfoForeground": "#878580"
+  }
+}
