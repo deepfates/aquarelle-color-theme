@@ -74,7 +74,7 @@
   "bugs": {
     "url": "https://github.com/deepfates/aquarelle-color-theme/issues"
   },
-  "homepage": "https://github.com/deepfates/aquarelle-color-theme/blob/master/README.md",
+  "homepage": "https://github.com/deepfates/aquarelle-color-theme/blob/main/README.md",
   "license": "MIT",
   "devDependencies": {
     "nodemon": "^3.1.9"

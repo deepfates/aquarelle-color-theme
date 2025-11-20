@@ -1,6 +1,6 @@
 # Aquarelle Color Theme for Visual Studio Code
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-orange.svg)](https://github.com/deepfates/aquarelle-color-theme/blob/master/LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-orange.svg)](https://github.com/deepfates/aquarelle-color-theme/blob/main/LICENSE)
 [![Visual Studio Marketplace Installs](https://img.shields.io/visual-studio-marketplace/i/deepfates.aquarelle-color-theme)](https://marketplace.visualstudio.com/items?itemName=deepfates.aquarelle-color-theme)
 [![Visual Studio Marketplace Rating (Stars)](https://img.shields.io/visual-studio-marketplace/stars/deepfates.aquarelle-color-theme)](https://marketplace.visualstudio.com/items?itemName=deepfates.aquarelle-color-theme&ssr=false#review-details)
 
@@ -19,11 +19,11 @@ Like Alabaster, Aquarelle doesn't highlight standard language keywords—they're
 
 ## Dark theme preview
 
-<img src="https://github.com/deepfates/aquarelle-color-theme/raw/master/preview-dark.png" title="Aquarelle dark preview" />
+<img src="https://github.com/deepfates/aquarelle-color-theme/raw/main/preview-dark.png" title="Aquarelle dark preview" />
 
 ## Light theme preview
 
-<img src="https://github.com/deepfates/aquarelle-color-theme/raw/master/preview.png" title="Aquarelle light preview" />
+<img src="https://github.com/deepfates/aquarelle-color-theme/raw/main/preview.png" title="Aquarelle light preview" />
 
 ## Highlighting Philosophy
 
